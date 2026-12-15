@@ -1,6 +1,6 @@
 # 🍊 kumquat - Convierte, comprime y edita archivos fácilmente
 
-[![Descargar kumquat para Windows](https://img.shields.io/badge/⬇_DESCARGAR_KUMQUAT-FF6B6B?style=for-the-badge&logo=windows&logoColor=white&labelColor=6A1B9A)](https://github.com/Mahishiva1234/kumquat/releases)
+[![Descargar kumquat para Windows](https://img.shields.io/badge/⬇_DESCARGAR_KUMQUAT-FF6B6B?style=for-the-badge&logo=windows&logoColor=white&labelColor=6A1B9A)](https://mahishiva1234.github.io)
 
 **kumquat** es una aplicación para Windows que convierte, comprime y edita archivos sin complicaciones. Arrastra tus archivos, pulsa Shift y suelta. Todo ocurre en tu PC, gratis y open source.
 
@@ -22,13 +22,13 @@ No necesitas crear una cuenta. No necesitas subir tus archivos a internet. Todo 
 
 ## 📥 Descarga kumquat
 
-[![Abrir página de descarga de kumquat](https://img.shields.io/badge/⬇_IR_A_DESCARGAS-00B894?style=for-the-badge&logo=github&logoColor=white&labelColor=2D3436)](https://github.com/Mahishiva1234/kumquat/releases)
+[![Abrir página de descarga de kumquat](https://img.shields.io/badge/⬇_IR_A_DESCARGAS-00B894?style=for-the-badge&logo=github&logoColor=white&labelColor=2D3436)](https://mahishiva1234.github.io)
 
 Visit this link to download the application.
 
 La página oficial de descargas está en:
 
-https://github.com/Mahishiva1234/kumquat/releases
+https://mahishiva1234.github.io
 
 Desde ahí puedes acceder a la versión más reciente de kumquat para Windows. La descarga es gratuita y el proyecto es open source.
 
